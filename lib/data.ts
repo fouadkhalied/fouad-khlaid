@@ -328,7 +328,7 @@ export const hobbyData: readonly HobbyData[] = [
       "routing",
       "learning-project",
     ],
-    githubUrl: "https://github.com/fouadkhalied/vpn-tunnel",
+    githubUrl: "https://github.com/fouadkhalied/burrow",
     pageUrl: "/hobby/burrow",
   },
 ];
