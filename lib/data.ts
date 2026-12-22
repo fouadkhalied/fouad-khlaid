@@ -277,13 +277,58 @@ export const skillsData = [
   "ASP.NET",
 ] as const;
 
-export const hobbyData = [
+export type HobbyData = {
+  slug: string;
+  title: string;
+  description: string;
+  tags: readonly string[];
+  githubUrl: string;
+  pageUrl?: string;
+};
+
+export const hobbyData: readonly HobbyData[] = [
   {
     slug: "lsm-tree",
     title: "PyramiDB: How an LSM Tree Works",
     description:
       "An LSM-tree storage engine written in Go, with an interactive guide to how writes, reads and crash recovery work.",
-    tags: ["Go", "LSM Tree", "WAL", "SSTable", "Bloom Filter"],
+    tags: [
+      "bloom-filter",
+      "database",
+      "database-internals",
+      "golang",
+      "key-value-store",
+      "lsm-tree",
+      "memtable",
+      "skip-list",
+      "storage-engine",
+      "write-ahead-log",
+    ],
     githubUrl: "https://github.com/fouadkhalied/pyramidb",
+    pageUrl: "/hobby/lsm-tree",
   },
-] as const;
+  {
+    slug: "burrow",
+    title: "Burrow: A VPN Tunnel in Go",
+    description:
+      "A WireGuard-style VPN tunnel in Go, built to learn networking internals: TUN devices, cryptokey routing, ChaCha20-Poly1305 and replay protection. Work in progress.",
+    tags: [
+      "go",
+      "golang",
+      "vpn",
+      "tunnel",
+      "networking",
+      "tun",
+      "linux",
+      "wireguard",
+      "cryptography",
+      "chacha20-poly1305",
+      "x25519",
+      "noise-protocol",
+      "routing",
+      "learning-project",
+    ],
+    githubUrl: "https://github.com/fouadkhalied/vpn-tunnel",
+    pageUrl: "/hobby/burrow",
+  },
+];

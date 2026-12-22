@@ -45,13 +45,15 @@ export default function Hobby() {
             </ul>
 
             <div className="mt-6 flex flex-wrap items-center gap-3 text-sm font-semibold">
-              <Link
-                href={`/hobby/${item.slug}`}
-                className="group flex items-center gap-2 rounded-full bg-gray-900 px-6 py-2.5 text-white transition hover:scale-105 dark:bg-white dark:text-gray-900"
-              >
-                Explore
-                <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
-              </Link>
+                            {item.pageUrl && (
+                <Link
+                  href={item.pageUrl}
+                  className="group flex items-center gap-2 rounded-full bg-gray-900 px-6 py-2.5 text-white transition hover:scale-105 dark:bg-white dark:text-gray-900"
+                >
+                  Explore
+                  <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
+                </Link>
+              )}
               <a
                 href={item.githubUrl}
                 target="_blank"
