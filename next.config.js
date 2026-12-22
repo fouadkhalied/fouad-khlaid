@@ -11,15 +11,6 @@ const nextConfig = {
   experimental: {
     serverActions: true,
   },
-  async redirects() {
-    return [
-      {
-        source: "/hobby/lsm-tree",
-        destination: "https://screenshot-exact-replica-286.lovable.app/",
-        permanent: false,
-      },
-    ];
-  },
 };
 
 module.exports = nextConfig;

@@ -31,6 +31,10 @@ export const links = [
     hash: "#projects",
   },
   {
+    name: "Hobby",
+    hash: "#hobby",
+  },
+  {
     name: "Contact",
     hash: "#contact",
   },
@@ -271,4 +275,15 @@ export const skillsData = [
   "Git",
   "GitHub Actions",
   "ASP.NET",
+] as const;
+
+export const hobbyData = [
+  {
+    slug: "lsm-tree",
+    title: "PyramiDB: How an LSM Tree Works",
+    description:
+      "An LSM-tree storage engine written in Go, with an interactive guide to how writes, reads and crash recovery work.",
+    tags: ["Go", "LSM Tree", "WAL", "SSTable", "Bloom Filter"],
+    githubUrl: "https://github.com/fouadkhalied/pyramidb",
+  },
 ] as const;
